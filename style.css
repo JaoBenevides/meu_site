@@ -1,0 +1,13 @@
+
+
+body {
+    /*background-color:blueviolet;
+*/
+    background-image: url(src/perfil_800x530.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+h1 {
+    color:#ffae00;
+}
